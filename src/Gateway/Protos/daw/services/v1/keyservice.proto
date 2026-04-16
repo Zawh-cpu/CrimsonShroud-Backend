@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option csharp_namespace = "CSDaw.Services.v1";
+
+import "google/protobuf/empty.proto";
+
+package services.v1;
+
+service KeyService {
+  rpc AddKey (AddKeyRequest) returns (google.protobuf.Empty);
+  rpc DelKey (DelKeyRequest) returns (google.protobuf.Empty);
+}
+
+message AddKeyRequest {
+  string id = 1;
+  string protocol = 2;
+  uint32 vpnLevel = 3;
+  string options = 4;
+}
+
+message DelKeyRequest {
+  string id = 1;
+  string protocol = 2;
+}

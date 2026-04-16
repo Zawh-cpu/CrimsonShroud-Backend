@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option csharp_namespace = "CSDaw.Entities";
+
+package entities;
+
+message StatsReply {
+  int64 timestamp = 1;
+  float cpu_loading = 2;
+  int32 core_status = 3;
+  int32 keys_loaded = 4;
+}

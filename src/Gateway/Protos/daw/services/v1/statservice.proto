@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option csharp_namespace = "CSDaw.Services.v1";
+
+package services.v1;
+
+import "google/protobuf/empty.proto";
+
+import "entities/statsreply.proto";
+
+service StatService {
+    rpc GetStatistic (google.protobuf.Empty) returns (entities.StatsReply) {}
+}

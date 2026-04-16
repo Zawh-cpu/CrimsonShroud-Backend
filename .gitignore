@@ -1,0 +1,6 @@
+.env
+compose.dev.yml
+*.log
+node_modules/
+bin/
+obj/
